@@ -22,5 +22,4 @@ Drop-down menu, allows access to shortcuts for internally registered actions (cu
 Configuration data
 ### About
 Shows application information, license information and contact details
-### Update Check (drop-down menu)
-Check for updates
+drop-down menu allows access to "Update Check" action
