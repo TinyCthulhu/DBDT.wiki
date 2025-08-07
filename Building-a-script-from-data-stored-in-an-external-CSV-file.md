@@ -1,1 +1,1 @@
-Not yet included in manual
+Not yet included in wiki.
