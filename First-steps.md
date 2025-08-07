@@ -5,16 +5,17 @@
 
 2) Select connection type   
 Currently, **"Firebird/Interbase"** is the only viable option.
-<img width="524" height="195" alt="003" src="https://github.com/user-attachments/assets/a8d91a54-92cc-44e5-99a0-4cdcccb96c20" />
 
-3) Define the connection details:
-- Alias - identifier of the currently registered connection
+<img src="https://github.com/user-attachments/assets/124346c4-1238-497e-8b5a-81c7ba8d3735" />
+
+3) Define connection details:
+- Alias - identifier of currently registered connection
 - Database connection string     
 >[!NOTE]
 >Help <img width="134" height="36" alt="image" src="https://github.com/user-attachments/assets/a217dc09-8112-4d9b-84ad-5f6d191f469c" /> provides more information about format of the connection string for current connection type
 - Login details: username, password, and role
 >[!NOTE]
->Omitting password forces prompt for credentials during login process 
+>Omitting password forces prompt for credentials during login procedure  
 - Character set
 - Path to the client library
 <img width="544" height="494" alt="004" src="https://github.com/user-attachments/assets/1ad69227-0263-4818-8b62-75519dd23fd3" />
@@ -26,8 +27,10 @@ Currently, **"Firebird/Interbase"** is the only viable option.
 <img width="530" height="129" alt="image" src="https://github.com/user-attachments/assets/2af56847-bca9-4c20-8447-909c3094699e" />    
   
 >[!NOTE]
->Help <img width="50" height="63" alt="image" src="https://github.com/user-attachments/assets/ffa0f75e-6370-4bbc-8dfa-65f5fb6c05a3" /> button provides additional information about each of a parameters.
+>Help <img width="25" height="32" alt="image" src="https://github.com/user-attachments/assets/ffa0f75e-6370-4bbc-8dfa-65f5fb6c05a3" /> button provides additional information about each of a parameters.
 
 4. Save and close connection parameters using **"OK"** button
 
-5. Double click (or use of menu action **"Connect"**) will try to establish connection to registered database and opens Database Explorer.
+5. Double click (or use of menu action **"Connect"**) will try to establish connection to registered database and opens Database Explorer.   
+<img src="https://github.com/user-attachments/assets/7a6cb1e5-e6c6-416e-b976-f08fb036c3e0" />
+
