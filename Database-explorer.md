@@ -1,6 +1,6 @@
 Database explorer provides access to data from registered connection
   
-<img src="https://github.com/user-attachments/assets/6e902222-4169-4977-8a13-2df0e52366d4" />
+<img src="https://github.com/user-attachments/assets/4c6fb165-85ee-4431-b8d2-6c4d7eca2a28" />
 
 # UI Elements
 - objects tree
