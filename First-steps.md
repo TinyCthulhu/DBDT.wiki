@@ -1,20 +1,33 @@
-First steps
-- Setting up a new connection
+# Setting up a new connection, step by step.
 
-1) Use the menu action or shortcut "Register connection"
+1) Use menu action or a shortcut: **"Register connection"**
+<img width="701" height="311" alt="image" src="https://github.com/user-attachments/assets/319866c7-263c-4520-9dba-f01d02008c5d" />
 
-2) Select connection type
-Currently, "Firebird/Interbase" is the only viable option.
+2) Select connection type   
+Currently, **"Firebird/Interbase"** is the only viable option.
+<img width="524" height="195" alt="003" src="https://github.com/user-attachments/assets/a8d91a54-92cc-44e5-99a0-4cdcccb96c20" />
 
-Define the connection details:
-3) Alias - the identifier of the currently registered connection
-4) Database connection string
-5) Help provides more information about the format of the connection string
-6) Login details: username, password, and role
-7) Character set
-8) Path to the client library
-9) The action allows you to check the validity of the current definition
-10) The "Additional" section provides access to additional parameters related to the database type
-11) The help provides additional information about each parameter.
+3) Define the connection details:
+- Alias - identifier of the currently registered connection
+- Database connection string     
+>[!NOTE]
+>Help <img width="134" height="36" alt="image" src="https://github.com/user-attachments/assets/a217dc09-8112-4d9b-84ad-5f6d191f469c" /> provides more information about format of the connection string for current connection type
+- Login details: username, password, and role
+>[!NOTE]
+>Omitting password forces prompt for credentials during login process 
+- Character set
+- Path to the client library
+<img width="544" height="494" alt="004" src="https://github.com/user-attachments/assets/1ad69227-0263-4818-8b62-75519dd23fd3" />
+   
+>[!TIP]
+>Use **"Test Connection"** action for check of the validity of the current definition
 
-Double click (or menu action Connect) will try to establish connection to registered database and open Database Explorer.
+- The "Additional" section provides access to additional parameters related to the database type
+<img width="530" height="129" alt="image" src="https://github.com/user-attachments/assets/2af56847-bca9-4c20-8447-909c3094699e" />    
+  
+>[!NOTE]
+>Help <img width="50" height="63" alt="image" src="https://github.com/user-attachments/assets/ffa0f75e-6370-4bbc-8dfa-65f5fb6c05a3" /> button provides additional information about each of a parameters.
+
+4. Save and close connection parameters using **"OK"** button
+
+5. Double click (or use of menu action **"Connect"**) will try to establish connection to registered database and opens Database Explorer.
