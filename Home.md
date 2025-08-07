@@ -6,20 +6,20 @@ Sample of UI snapshot with two registered connections and all standard actions a
 
 # Standard menu actions breakdown
 
-## Connection
-### Register connection
-Registers a new connection
-### Properties
-Edits the selected connection and its parameters
-### Remove
-Unregisters and deletes the selected connection with all associated connection data including stored history
-### Connect
-Connects to the selected connection and opens the dedicated Database Explorer
-## Options
-### Tools 
-Drop-down menu, allows access to shortcuts for internally registered actions (currently: "CSV Table", "XLS Table")
-### Settings
-Configuration data
-### About
-Shows application information, license information and contact details
-drop-down menu allows access to "Update Check" action
+- **Connection**
+    - **Register connection:**    
+    Registers a new connection
+    - **Properties:**   
+    Edits the selected connection and its parameters
+    - **Remove:**    
+    Unregisters and deletes the selected connection with all associated connection data including stored history
+    - **Connect:**    
+    Connects to the selected connection and opens the dedicated Database Explorer
+- Options
+    - **Tools:**    
+    Drop-down menu, allows access to shortcuts for internally registered actions (currently: "CSV Table", "XLS Table")
+    - **Settings:**    
+    Configuration data
+    - **About:**    
+    Shows application information, license information and contact details,    
+    drop-down menu allows access to "Update Check" action which (obviously) performs update check
