@@ -1,4 +1,6 @@
 - [[Application overview|Home]]
+  - [[Home#General view of the application]]
+  - [[Home#Standard menu actions breakdown]]
 - [[Database explorer]]
 - [[First steps]]
 - [[Building a script from data stored in an external CSV file]]
