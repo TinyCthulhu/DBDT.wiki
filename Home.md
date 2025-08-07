@@ -2,7 +2,7 @@
 
 User Interface (UI) and it's basic elements:
 
-<img width="810" height="513" alt="x001" src="https://github.com/user-attachments/assets/a8de071c-6376-4ed2-b6dc-33c8f6dc2ded" />
+<img src="https://github.com/user-attachments/assets/a8de071c-6376-4ed2-b6dc-33c8f6dc2ded" />
 
 - **Connection list**    
   Lists all registered connections, shows database icon, alias name and database connection string with internal application ID (_for debugging purposes_)    
@@ -32,8 +32,7 @@ User Interface (UI) and it's basic elements:
     Generic tools for browsing data sources and generating scripts from CSV-s and Excel files
     Drop-down menu allows access to shortcuts for internally registered actions (currently: _"CSV Table", "XLS Table"_)
     - **Settings:**    
-    Opens configuration interface      
-    Parameters specified in "Settings" will be preserved between sessions.    
+    Opens configuration interface         
         <img width="325" height="256" alt="image" src="https://github.com/user-attachments/assets/44bcfd7e-bf94-4b93-a9e1-1accf874f067" />
     - **About:**    
     Shows application information, license information and contact details,    
