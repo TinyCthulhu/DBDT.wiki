@@ -1,5 +1,5 @@
-- <h3>[[Application overview|Home]]</h3>   
-  - [[UI Elements|Home#General view of the application]]   
+- **[[Application overview|Home]]**
+  - [[UI Elements|Home#General view of the application]]
   - [[Standard menu actions|Home#Standard menu actions breakdown]]   
 - **[[Database explorer]]**
 - **[[First steps]]**
