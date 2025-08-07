@@ -33,7 +33,7 @@ User Interface (UI) and it's basic elements:
     Drop-down menu allows access to shortcuts for internally registered actions (currently: _"CSV Table", "XLS Table"_)
     - **Settings:**    
     Opens configuration interface      
-    Parameters specified in "Settings" going to be preserved between sessions.    
+    Parameters specified in "Settings" will be preserved between sessions.    
         <img width="325" height="256" alt="image" src="https://github.com/user-attachments/assets/44bcfd7e-bf94-4b93-a9e1-1accf874f067" />
     - **About:**    
     Shows application information, license information and contact details,    
